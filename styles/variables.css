@@ -2,3 +2,19 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --main-font: "IBM Plex Mono";
+  --main-font-size: 18px;
+  --main-text-color: #f1b2ce;
+  --main-bg-color: #000028;
+  --title-block-text-color: #000028;
+  --title-bold-weight: 700;
+  --title-block-bg-color: #ff0070;
+  --subtitle-text-color: #ff0070;
+  --header-title-text-color: #db00ff;
+  --header-title-font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  --decoration-color: #ff0070;
+  --button-hover-color: rgba(255, 0, 112, 0.4);
+  --accent-color: #ff0070;
+  --page-bg-img: url("../images/cover-image-dark.png");
+}

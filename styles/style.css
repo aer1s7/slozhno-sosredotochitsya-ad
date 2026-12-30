@@ -260,14 +260,12 @@
   .content__section-reasons,
   .content__section-advices {
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 0.9fr 1.8fr;
+    gap: 20px;
   }
+
 
   .content__section-reasons .section__title {
-    margin-inline-end: 24px;
-  }
-
-  .content__section-advices .section__title {
     margin-inline-end: 24px;
   }
 

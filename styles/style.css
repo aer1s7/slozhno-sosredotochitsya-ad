@@ -260,7 +260,7 @@
   .content__section-reasons,
   .content__section-advices {
     display: grid;
-    grid-template-columns: 1fr 1.8fr;
+    grid-template-columns: 1fr 2fr;
   }
 
   .content__section-reasons .section__title {
@@ -342,6 +342,7 @@
   .content__section-factors .section__title {
     grid-column: 1;
     margin-inline-end: 24px;
+    margin-block-end: 0;
   }
 
   .content__section-factors .card {

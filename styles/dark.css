@@ -9,8 +9,22 @@
     Так стили написанные ниже будут иметь больший вес,
     чем стили в медиазапросе предпочтений пользователя
   */
+  --main-text-color: #f1b2ce;
+  --main-bg-color: #000028;
+  --title-block-text-color: #000028;
+  --title-block-bg-color: #ff0070;
+  --subtitle-text-color: #ff0070;
+  --header-title-text-color: #db00ff;
+  --decoration-color: #ff0070;
+  --button-hover-color: rgba(255, 0, 112, 0.4);
+  --accent-color: #ff0070;
+  --page-bg-img: url("../images/cover-image-dark.png");
 }
 
 .theme-dark .page {
-  /* Вам также нужно будет написать ряд подобных селекторов */
+  background-image: var(--page-bg-img);
+}
+
+.theme-light .page .header__lamp {
+  display: block;
 }
